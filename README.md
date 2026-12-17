@@ -2,10 +2,6 @@
 
 Software developer in Georgia, finishing an AAS in Computer Programming at Gwinnett Technical College (May 2027). I build full-stack web applications and appreciate understanding systems holistically.
 
-## Currently building
-- **Car ordering platform**: order a car for pickup or delivery, or schedule a test drive. React frontend, backend API, SQL database, hosted on AWS. *(in progress)*
-- **Investing education app**: interactive financial-math tools, live market data, and an AI study assistant. *(in progress)*
-
 ## Stack
 **Languages:** Java · C++ · JavaScript · TypeScript · SQL · HTML/CSS
 
